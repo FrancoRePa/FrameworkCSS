@@ -1,0 +1,7 @@
+.nav-hover .nav-link {
+    transition: transform 0.2s ease-in-out;
+}
+
+.nav-hover .nav-link:hover {
+    transform: scale(1.15);
+}
